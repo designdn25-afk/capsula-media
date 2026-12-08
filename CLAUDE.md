@@ -473,3 +473,16 @@ fluidă, fără întreruperi”. O pagină nu poate cere mai multă memorie plă
   `tools/publica_pages.sh`; nu o edita de mână), la https://designdn25-afk.github.io/capsula-media/gradina.html , iar ChatGPT o pune
   în site ca fereastră încadrată (iframe). Pagina trimite gazdei înălțimea ei (`postMessage`, câmpul `casecapsulaGradina`).
 - Orice schimbare a grădinii apare singură și în site-ul lui (e aceeași pagină). Mențiunile AI și `noindex` rămân și aici.
+
+## Biblioteci de animație pentru site-uri (8 dec 2026) — de folosit la site-urile noi
+Clientul a trimis un filmuleț de pe Instagram („trei biblioteci pentru lucrul cu Claude”: **GSAP**, **Lenis**, **React Bits**; apare și
+21st.dev) și a cerut: „să instalăm și noi pluginurile astea și mereu să le folosim la construirea site-urilor”.
+- **Instalate local** în `site/vendor/anim/` (nu se încarcă de pe alte site-uri): `gsap.min.js`, `ScrollTrigger.min.js`, `SplitText.min.js`
+  (GSAP 3.15.1, gratuit și pentru uz comercial), `lenis.min.js` + `lenis.css` (Lenis 1.3.30, derulare lină). Probate: merg.
+- **React Bits** e o colecție de efecte gata făcute pentru React; site-urile de aici sunt fără React, deci efectele se **rescriu** în
+  cod simplu cu GSAP (text care apare literă cu literă, fundaluri animate, butoane), nu se instalează ca atare. Pentru componente
+  gata făcute există și skill-ul `21st:21st-ui`.
+- **Regulă:** la orice site nou sau secțiune nouă, animațiile se fac cu GSAP (+ ScrollTrigger / SplitText), iar derularea lină cu Lenis,
+  copiate din `site/vendor/anim/` în proiectul respectiv. **Paginile existente care îi plac clientului nu se schimbă** fără să ceară el
+  (regula „schimbă doar ce cere”); Lenis nu se pune peste prima pagină a capsulelor fără probă (are deja derulare lină proprie și scene
+  legate de derulare). Respectă „mișcare redusă” (fără animații când e cerută).
