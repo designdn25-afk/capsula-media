@@ -486,3 +486,18 @@ Clientul a trimis un filmuleț de pe Instagram („trei biblioteci pentru lucrul
   copiate din `site/vendor/anim/` în proiectul respectiv. **Paginile existente care îi plac clientului nu se schimbă** fără să ceară el
   (regula „schimbă doar ce cere”); Lenis nu se pune peste prima pagină a capsulelor fără probă (are deja derulare lină proprie și scene
   legate de derulare). Respectă „mișcare redusă” (fără animații când e cerută).
+
+## Turul „AgroKart Expo 360°” din ChatGPT, de făcut „mai real” (23 dec 2026) — început, neterminat
+- Clientul: https://agrokart-tur-expo.h2oladozator.chatgpt.site „vreau să-mi faci și mie sută la sută să pară mai real în Claude, dar să
+  copii casele să fie fix așa, dar mai real”. E un tur 360° făcut în ChatGPT: 5 opriri (hala, tractorul TYE 604, miniexcavatorul KN-20,
+  case capsulă, case modulare), fiecare o panoramă desenată pe calculator (`media/hall0…4.webp`, 5376×2688; `demo0…4.webp` mici), plus
+  catalog, galerie (poze reale `f*.jpg`, `h0*.jpg`, 4 filmări) și contact. Fișierele paginii: `index.html`, `content.js`, `sphere.js`,
+  `tour.js`, `panels.js`, `tour.css`, `fonts/`. Gazda a fost adăugată la mediul de lucru. Copia descărcată a stat doar în scratchpad
+  (se pierde; se descarcă din nou de pe site).
+- **Prima probă (2.272 de credite, nod `fjugWYVGgFBPcznfY8I6` în fluxul AgroKart): nereușită.** Toată panorama `hall3` trecută prin
+  `gemini-3-pro-image` („re-texture… WITHOUT changing geometry”, 16:9 4K: modelul nu mai primește `aspect_ratio: auto`) a ieșit aproape
+  identică cu desenul (nu „mai reală”) și, în partea dreaptă, mutată față de original. **Nu repeta rețeta asta.**
+- **Calea care are șanse** (ca la ferestrele lui X7): fiecare casă / utilaj tăiat ca bucată din panoramă, făcut real separat (cu o
+  fotografie reală ca țintă: pozele din galeria turului, pozele X7), apoi lipit la loc cu margine ștearsă. ≈ 6 bucăți pe panoramă × 5
+  panorame ≈ 30 de imagini ≈ 60.000–70.000 de credite (rămase la 23 dec: ≈ 130.000). Cere acordul clientului pentru credite. Bucățile
+  trebuie urcate undeva cu adresă https ca să le citească generatorul (conectorul nu mai are unealtă de încărcare directă).
